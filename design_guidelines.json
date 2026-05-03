@@ -1,0 +1,114 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "design_philosophy": "Cinematic, emotional, and ultra-premium. We use deep charcoal backgrounds layered with rich gold accents and elegant serif typography to evoke the feeling of a high-end film studio. This avoids standard SaaS patterns, focusing on negative space, emotional imagery, and luxury editorial design.",
+  "colors": {
+    "background": "#0A0B0C",
+    "surface": "#121417",
+    "surface_elevated": "#1A1D21",
+    "primary": "#D4AF37",
+    "primary_hover": "#C5A059",
+    "secondary": "#2A2D35",
+    "text_primary": "#FDFCF0",
+    "text_secondary": "#A1A4AB",
+    "border": "rgba(253, 252, 240, 0.1)",
+    "accent_gold": "#D4AF37"
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "Outfit",
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none font-medium",
+      "h2": "text-4xl sm:text-5xl tracking-tight font-medium",
+      "h3": "text-2xl sm:text-3xl font-medium",
+      "body": "text-base sm:text-lg leading-relaxed text-text_secondary",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-primary"
+    }
+  },
+  "layout_and_spacing": {
+    "container_padding": "px-6 md:px-12 lg:px-24 py-16 md:py-32",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 gap-8",
+    "card_padding": "p-8 md:p-12",
+    "border_radius": "rounded-none"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D4AF37] hover:bg-[#C5A059] text-[#0A0B0C] font-semibold px-8 py-4 rounded-sm transition-all duration-300",
+      "secondary": "bg-transparent border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37]/10 px-8 py-4 rounded-sm transition-all duration-300"
+    },
+    "cards": {
+      "pricing": "bg-surface border border-border rounded-sm flex flex-col hover:border-primary/50 transition-colors duration-300 relative overflow-hidden",
+      "pricing_premium": "bg-surface border border-primary rounded-sm flex flex-col relative overflow-hidden ring-1 ring-primary/20",
+      "testimonial": "bg-surface_elevated p-8 border border-border/50 rounded-sm"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 bg-[#0A0B0C]/80 backdrop-blur-xl border-b border-white/5 py-4",
+      "links": "text-text_secondary hover:text-white transition-colors text-sm uppercase tracking-wider"
+    },
+    "surface_effects": {
+      "glassmorphism": "backdrop-blur-xl bg-[#0A0B0C]/60 border border-white/10"
+    }
+  },
+  "sections": {
+    "hero": {
+      "layout": "relative min-h-[90vh] flex items-center justify-center text-center",
+      "background": "image with bg-black/60 overlay for text contrast",
+      "content": "Overline (THE CROWD'S CUT), H1 (EVERY ANGLE. ONE PERFECT STORY.), Body (We turn your guests' footage into premium cinematic films in 48 hours), CTA Button (View Packages)"
+    },
+    "how_it_works": {
+      "layout": "py-24 md:py-32 bg-surface relative overflow-hidden",
+      "structure": "3-column grid with step numbers (01, 02, 03) in large, low-opacity serif font behind the text. Steps: Upload via Dropbox/WeTransfer, We Edit in 48h, Receive Films."
+    },
+    "pricing": {
+      "layout": "py-24 md:py-32 bg-background relative",
+      "structure": "3 bento-style vertical cards. £499 (Basic shorter edit), £1499 (Highlight film + ceremony), £2500 (Cinematic Full). Display vertical/horizontal indicators. Center card slightly elevated or highlighted with gold border."
+    },
+    "testimonials": {
+      "layout": "py-24 bg-surface_elevated",
+      "structure": "Grid of minimal text cards with authentic wedding/event photos and star ratings."
+    },
+    "faq": {
+      "layout": "py-24 max-w-3xl mx-auto",
+      "structure": "Accordion style (customized Shadcn Accordion with dark theme + gold borders on active states)."
+    },
+    "footer": {
+      "layout": "py-24 md:py-32 border-t border-border bg-background flex flex-col items-center justify-center text-center",
+      "structure": "Large serif logo rendering, contact email (adrian@mrryan.co.uk) as a massive link, and minimalistic legal/social links."
+    }
+  },
+  "media": {
+    "logo": {
+      "url": "https://customer-assets.emergentagent.com/job_ee2464cf-8c9e-476b-8ee3-fbe045ff18a9/artifacts/rnvu60o8_Gemini_Generated_Image_rohq8frohq8frohq.png",
+      "description": "The Crowd's Cut official logo - gold swirl on dark charcoal with serif wordmark."
+    },
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1768777274270-5598fb227aa7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwc3BhcmtsZXJzJTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzc3ODAxNjEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Cinematic shot of a wedding couple dancing with sparklers."
+    },
+    "how_it_works_texture": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/ee2464cf-8c9e-476b-8ee3-fbe045ff18a9/images/bebbf2672420cce58fc0278ea3c36f5f0524dfeb67fa68e1edefb6d7fbcf4307.png",
+      "description": "Abstract gold film strip for background texture in the How it Works section."
+    },
+    "pricing_background_texture": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/ee2464cf-8c9e-476b-8ee3-fbe045ff18a9/images/41a5815cbb1737df45f1854440c83490dc0ff17934ac2a481d016c7ce7f0950b.png",
+      "description": "Velvet light leak background texture to add depth to pricing or footer sections."
+    },
+    "testimonial_image_1": {
+      "url": "https://images.unsplash.com/photo-1768777273847-e5d8531b7fc5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHx3ZWRkaW5nJTIwc3BhcmtsZXJzJTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzc3ODAxNjEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Wedding celebration."
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use minimalist, thin-stroke icons. Avoid filling them. Gold or Text Secondary color depending on context."
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must respond. Buttons lift slightly (-translate-y-1). Border colors of interactive cards shift from transparent/faint to solid gold on hover.",
+    "scroll_animations": "Use gentle fade-up (opacity 0 to 1, translate-y-4 to 0) for section reveals using framer-motion.",
+    "transitions": "Use 'transition-all duration-300 ease-out' universally."
+  },
+  "accessibility": {
+    "testing_attributes": "All CTA buttons (e.g., data-testid='pricing-book-basic-button'), links, and interactive elements must include 'data-testid'.",
+    "contrast": "Ensure all text against dark charcoal meets WCAG AA 4.5:1 ratio. Gold text on dark meets this ratio easily."
+  }
+}
