@@ -1,34 +1,57 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
+/* App-specific styles for The Crowd's Cut */
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
-}
-
-.App-header {
-    background-color: #0f0f10;
+.App {
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+    background: var(--tcc-bg);
 }
 
-.App-link {
-    color: #61dafb;
+/* Hero vignette */
+.hero-vignette {
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(10, 11, 12, 0) 0%,
+            rgba(10, 11, 12, 0.55) 55%,
+            rgba(10, 11, 12, 0.92) 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(10, 11, 12, 0.3) 0%,
+            rgba(10, 11, 12, 0.85) 100%
+        );
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Pricing card subtle inner glow */
+.card-glow {
+    box-shadow:
+        inset 0 1px 0 rgba(212, 175, 55, 0.08),
+        0 1px 0 rgba(0, 0, 0, 0.6);
+}
+
+.card-glow-featured {
+    box-shadow:
+        inset 0 1px 0 rgba(212, 175, 55, 0.25),
+        0 30px 60px -30px rgba(212, 175, 55, 0.25);
+}
+
+/* Hairline divider */
+.hairline {
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(212, 175, 55, 0.5),
+        transparent
+    );
+    height: 1px;
+    width: 100%;
+}
+
+/* Step number outline */
+.step-number {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    -webkit-text-stroke: 1px rgba(212, 175, 55, 0.35);
+    color: transparent;
+    line-height: 0.9;
 }
