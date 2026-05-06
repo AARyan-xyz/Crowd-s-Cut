@@ -45,7 +45,7 @@ export default function Nav() {
             <span className="font-serif text-lg tracking-wide text-[#fdfcf0]">
               The Crowd&rsquo;s Cut
             </span>
-            <ByOpticks className="text-[9px] mt-0.5" />
+            <ByOpticks className="text-[9px] mt-0.5" asLink={false} />
           </span>
         </a>
 
