@@ -3,6 +3,7 @@ import Hero from "@/components/site/Hero";
 import HowItWorks from "@/components/site/HowItWorks";
 import Pricing from "@/components/site/Pricing";
 import Testimonials from "@/components/site/Testimonials";
+import BookCall from "@/components/site/BookCall";
 import FAQ from "@/components/site/FAQ";
 import CtaFooter from "@/components/site/CtaFooter";
 
@@ -14,6 +15,7 @@ export default function Landing() {
       <HowItWorks />
       <Pricing />
       <Testimonials />
+      <BookCall />
       <FAQ />
       <CtaFooter />
     </main>

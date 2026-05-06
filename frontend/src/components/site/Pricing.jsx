@@ -1,5 +1,5 @@
 import { Check, Star } from "lucide-react";
-import { PACKAGES } from "@/lib/content";
+import { PACKAGES, BRAND } from "@/lib/content";
 import { useReveal } from "@/hooks/useReveal";
 
 function PricingCard({ pkg, idx }) {
@@ -143,10 +143,10 @@ export default function Pricing() {
         >
           Need something bespoke?{" "}
           <a
-            href="mailto:adrian@mrryan.co.uk"
+            href={`mailto:${BRAND.email}`}
             className="gold-link text-[#d4af37]"
           >
-            Email Adrian
+            Email us
           </a>{" "}
           — we tailor edits for any occasion.
         </p>

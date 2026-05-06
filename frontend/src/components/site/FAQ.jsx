@@ -4,7 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { FAQS } from "@/lib/content";
+import { FAQS, BRAND } from "@/lib/content";
 import { useReveal } from "@/hooks/useReveal";
 
 export default function FAQ() {
@@ -61,11 +61,11 @@ export default function FAQ() {
             Still have questions?
           </p>
           <a
-            href="mailto:adrian@mrryan.co.uk"
+            href={`mailto:${BRAND.email}`}
             data-testid="faq-contact-email"
             className="font-serif text-2xl lg:text-3xl text-[#d4af37] gold-link"
           >
-            adrian@mrryan.co.uk
+            {BRAND.email}
           </a>
         </div>
       </div>

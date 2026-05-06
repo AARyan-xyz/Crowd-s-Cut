@@ -1,5 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import { BRAND } from "@/lib/content";
+import ByOpticks from "@/components/site/ByOpticks";
 
 export default function Hero() {
   return (
@@ -29,14 +30,17 @@ export default function Hero() {
         <div className="flex-1 flex items-center">
           <div className="w-full max-w-[1400px] mx-auto px-6 md:px-10 lg:px-16 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-9 xl:col-span-8">
-              <div className="flex items-center gap-4 mb-8">
-                <span className="h-px w-12 bg-[#d4af37]" />
-                <span
-                  data-testid="hero-overline"
-                  className="text-[11px] tracking-[0.3em] uppercase text-[#d4af37] font-medium"
-                >
-                  The Crowd&rsquo;s Cut
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-8">
+                <span className="flex items-center gap-4">
+                  <span className="h-px w-12 bg-[#d4af37]" />
+                  <span
+                    data-testid="hero-overline"
+                    className="text-[11px] tracking-[0.3em] uppercase text-[#d4af37] font-medium"
+                  >
+                    The Crowd&rsquo;s Cut
+                  </span>
                 </span>
+                <ByOpticks className="text-[10px]" />
               </div>
 
               <h1

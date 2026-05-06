@@ -1,9 +1,12 @@
 // Content for The Crowd's Cut landing page
 export const BRAND = {
   name: "The Crowd's Cut",
+  parent: "OPTICKS",
+  parentUrl: "https://opticks.xyz",
   tagline: "Every angle. One perfect story.",
-  email: "adrian@mrryan.co.uk",
-  logo: "https://customer-assets.emergentagent.com/job_ee2464cf-8c9e-476b-8ee3-fbe045ff18a9/artifacts/rnvu60o8_Gemini_Generated_Image_rohq8frohq8frohq.png",
+  email: "hello@opticks.xyz",
+  calendly: "https://calendly.com/hello-opticks/30min",
+  logo: "https://customer-assets.emergentagent.com/job_party-edit-hub/artifacts/218372bj_ChatGPT%20Image%20May%205%2C%202026%2C%2010_48_45%20PM.png",
   heroImage:
     "https://images.unsplash.com/photo-1768777274270-5598fb227aa7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwc3BhcmtsZXJzJTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzc3ODAxNjEwfDA&ixlib=rb-4.1.0&q=85",
 };

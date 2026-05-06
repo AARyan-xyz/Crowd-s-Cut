@@ -1,4 +1,4 @@
-import { STEPS } from "@/lib/content";
+import { STEPS, BRAND } from "@/lib/content";
 import { useReveal } from "@/hooks/useReveal";
 import { UploadCloud, Scissors, Film } from "lucide-react";
 
@@ -77,11 +77,11 @@ export default function HowItWorks() {
               Drop everything into a Dropbox or WeTransfer folder, then send
               the link to{" "}
               <a
-                href="mailto:adrian@mrryan.co.uk"
+                href={`mailto:${BRAND.email}`}
                 data-testid="howto-email-link"
                 className="gold-link text-[#d4af37]"
               >
-                adrian@mrryan.co.uk
+                {BRAND.email}
               </a>
             </p>
           </div>

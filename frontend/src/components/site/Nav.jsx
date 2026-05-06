@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { BRAND } from "@/lib/content";
+import ByOpticks from "@/components/site/ByOpticks";
 
 const links = [
   { href: "#how-it-works", label: "How it works" },
   { href: "#pricing", label: "Pricing" },
   { href: "#testimonials", label: "Stories" },
+  { href: "#book-call", label: "Book a call" },
   { href: "#faq", label: "FAQ" },
 ];
 
@@ -36,11 +38,14 @@ export default function Nav() {
         >
           <img
             src={BRAND.logo}
-            alt="The Crowd's Cut"
-            className="h-10 w-10 object-cover rounded-sm"
+            alt="The Crowd's Cut by OPTICKS"
+            className="h-10 w-10 object-contain rounded-sm"
           />
-          <span className="font-serif text-lg tracking-wide text-[#fdfcf0] hidden sm:block">
-            The Crowd&rsquo;s Cut
+          <span className="hidden sm:flex flex-col leading-tight">
+            <span className="font-serif text-lg tracking-wide text-[#fdfcf0]">
+              The Crowd&rsquo;s Cut
+            </span>
+            <ByOpticks className="text-[9px] mt-0.5" />
           </span>
         </a>
 

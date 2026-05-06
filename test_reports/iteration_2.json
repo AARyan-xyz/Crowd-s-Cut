@@ -1,0 +1,35 @@
+{
+  "summary": "Frontend-only regression + new feature verification for The Crowd's Cut by OPTICKS landing page. All 10 requested checks passed after one environmental fix (frontend restart required to pick up updated public/index.html favicon). Logo URL, BY OPTICKS branding, OPTICKS external link, email swap to hello@opticks.xyz, Nav Book-a-call link, new BookCall section with Calendly iframe, footer Calendly CTA, previous Hero/Pricing/Testimonials/FAQ/Mobile-nav all verified on desktop (1920x1080) and mobile (375x800) viewports against REACT_APP_BACKEND_URL.",
+  "backend_issues": { "critical": [], "minor": [] },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [],
+    "console_warnings": [
+      {
+        "component": "Nav.jsx / ByOpticks.jsx",
+        "issue": "Hydration warning: <a> cannot be nested inside <a>. nav-brand anchor (href='#top') contains ByOpticks which renders an anchor to https://opticks.xyz. React logs two identical 'In HTML, <a> cannot be a descendant of <a>' warnings on every page load. Functionality works but HTML is invalid and clicking the OPTICKS text from the nav brand area may also trigger the outer #top anchor.",
+        "priority": "MEDIUM",
+        "suggested_fix": "In Nav.jsx render the brand area without wrapping the full block in an <a>; either (a) split logo/text into a button that scrolls to #top and keep ByOpticks outside the anchor, or (b) pass a prop to ByOpticks to render OPTICKS as a <span> (non-link) when used inside Nav brand, and only render the real anchor in Hero/Footer."
+      }
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Fix nested <a> inside <a> in Nav brand (Nav.jsx + ByOpticks.jsx) to remove React hydration warning and invalid HTML.",
+    "Note for main agent: public/index.html changes (e.g., favicon) require `sudo supervisorctl restart frontend` — hot reload does not pick them up. I restarted frontend during this run."
+  ],
+  "critical_code_review_comments": [
+    "Nav.jsx wraps logo+brand text+ByOpticks in a single <a href='#top'>. ByOpticks always renders an <a> to https://opticks.xyz — this produces nested anchors which is invalid HTML and triggers React hydration errors.",
+    "BookCall.jsx Calendly iframe has no sandbox attribute or referrerPolicy; acceptable for marketing page but worth noting.",
+    "footer-cta-calendly anchor points to in-page '#book-call' rather than directly to the Calendly URL — intentional (scrolls to embed) and acceptable, but naming implies external Calendly link."
+  ],
+  "updated_files": [],
+  "success_rate": { "backend": "N/A", "frontend": "100% (10/10 requested checks)" },
+  "test_credentials": "none required",
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Verified on 2026-01: logo=218372bj_ChatGPT asset in nav, footer, favicon; by-opticks appears 3x (nav, hero overline, footer); opticks-link href=https://opticks.xyz target=_blank; hello@opticks.xyz in howto-email-link/faq-contact-email/footer-email-cta (all mailto:); no occurrence of adrian@mrryan.co.uk; nav-book-a-call href=#book-call scrolls to book-call-section which is between Testimonials and FAQ; book-call-iframe src contains calendly.com/hello-opticks/30min; book-call-external-link target=_blank; three perks book-call-perk-0/1/2 present; footer-cta-calendly present (href=#book-call); mobile nav panel opens and contains 'Book a call' link. Only issue: nested anchor warning in Nav brand.",
+  "rca of the issue": "Favicon appeared stale in the served HTML because CRA serves public/index.html via webpack-dev-server which does not hot-reload index.html changes. Resolved by `sudo supervisorctl restart frontend`. Source code was already correct. The nested <a> console warning is a genuine code issue in Nav.jsx — the brand <a href='#top'> wraps ByOpticks which itself renders an <a href='https://opticks.xyz'>."
+}
