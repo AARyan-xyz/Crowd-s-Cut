@@ -21,8 +21,8 @@ function PricingCard({ pkg, idx }) {
           data-testid={`pricing-badge-${pkg.id}`}
           className="absolute -top-px left-1/2 -translate-x-1/2 flex items-center gap-2 bg-[#d4af37] text-[#0a0b0c] px-5 py-2 text-[10px] tracking-[0.25em] uppercase font-semibold"
         >
+          Most popular
           <Star size={12} strokeWidth={2.5} fill="currentColor" />
-          Most Booked
         </div>
       )}
 
@@ -82,6 +82,8 @@ function PricingCard({ pkg, idx }) {
 
       <a
         href={pkg.bookUrl}
+        target="_blank"
+        rel="noopener noreferrer"
         data-testid={`pricing-book-${pkg.id}-button`}
         className={`block text-center px-6 py-4 rounded-sm text-xs tracking-[0.22em] uppercase font-semibold transition-all duration-300 hover:-translate-y-0.5 ${
           featured
@@ -116,7 +118,7 @@ export default function Pricing() {
           <div className="flex items-center justify-center gap-4 mb-6">
             <span className="h-px w-12 bg-[#d4af37]" />
             <span className="text-[11px] tracking-[0.3em] uppercase text-[#d4af37]">
-              Packages
+              ✦ Pricing
             </span>
             <span className="h-px w-12 bg-[#d4af37]" />
           </div>

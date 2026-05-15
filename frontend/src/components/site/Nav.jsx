@@ -39,7 +39,7 @@ export default function Nav() {
           <img
             src={BRAND.logo}
             alt="The Crowd's Cut by OPTICKS"
-            className="h-10 w-10 object-contain rounded-sm"
+            className="h-[60px] w-[60px] object-contain rounded-sm"
           />
           <span className="hidden sm:flex flex-col leading-tight">
             <span className="font-serif text-lg tracking-wide text-[#fdfcf0]">
@@ -61,7 +61,9 @@ export default function Nav() {
             </a>
           ))}
           <a
-            href="#pricing"
+            href="https://calendly.com/hello-opticks/30min"
+            target="_blank"
+            rel="noopener noreferrer"
             data-testid="nav-book-cta"
             className="text-[11px] tracking-[0.22em] uppercase bg-[#d4af37] hover:bg-[#c5a059] text-[#0a0b0c] font-semibold px-5 py-3 rounded-sm transition-all duration-300"
           >
@@ -96,7 +98,9 @@ export default function Nav() {
               </a>
             ))}
             <a
-              href="#pricing"
+              href="https://calendly.com/hello-opticks/30min"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               data-testid="nav-mobile-book-cta"
               className="text-sm tracking-[0.2em] uppercase bg-[#d4af37] text-[#0a0b0c] font-semibold px-5 py-3 rounded-sm text-center"

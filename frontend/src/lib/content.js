@@ -15,12 +15,12 @@ export const PACKAGES = [
   {
     id: "basic",
     name: "The Short Cut",
-    price: "£499",
+    price: "£299",
     tagline: "A tight, shareable edit — the best moments in minutes.",
     turnaround: "Delivered within 48 hours",
     format: "Horizontal or Vertical",
     length: "Up to 3 minutes",
-    bookUrl: "#book-basic",
+    bookUrl: "https://calendly.com/hello-opticks/30min",
     features: [
       "Handpicked highlights from guest footage",
       "Colour grading & audio mastering",
@@ -33,12 +33,12 @@ export const PACKAGES = [
   {
     id: "highlight",
     name: "The Highlight",
-    price: "£1,499",
+    price: "£599",
     tagline: "Full highlight film plus a ceremony edit your family will replay.",
     turnaround: "Delivered within 48 hours",
     format: "Horizontal or Vertical",
     length: "5–8 min highlight + ceremony edit",
-    bookUrl: "#book-highlight",
+    bookUrl: "https://calendly.com/hello-opticks/30min",
     features: [
       "Full cinematic highlight film",
       "Ceremony / key-moment edit",
@@ -52,12 +52,12 @@ export const PACKAGES = [
   {
     id: "cinematic",
     name: "The Cinematic",
-    price: "£2,500",
+    price: "£1,999",
     tagline: "The full-length film. Every angle, every moment, every format.",
     turnaround: "Delivered within 48 hours",
     format: "Horizontal AND Vertical",
     length: "Feature-length cinematic cut",
-    bookUrl: "#book-cinematic",
+    bookUrl: "https://calendly.com/hello-opticks/30min",
     features: [
       "Full-length cinematic documentary film",
       "Advanced editing & sound design",
@@ -138,3 +138,55 @@ export const FAQS = [
     a: "Every package includes at least one round of revisions. The Highlight gets two, and The Cinematic gets unlimited revisions within 14 days of delivery.",
   },
 ];
+
+
+// Scrolling marquee tags (OPTICKS-style)
+export const MARQUEE_TAGS = [
+  "Wedding films",
+  "Birthday edits",
+  "Anniversary cuts",
+  "Vertical reels",
+  "Cinematic grade",
+  "48-hour delivery",
+  "Dropbox & WeTransfer",
+  "4K finishing",
+  "Sound design",
+];
+
+// "Worked with" logos (mirrored from opticks.xyz)
+export const PARTNERS = [
+  {
+    name: "English National Ballet",
+    src: "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/himdkouc_english-national-ballet-1200p.png",
+  },
+  {
+    name: "Universal Music",
+    src: "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/7t50m7ml_Universal_Music_Group_logo.svg",
+  },
+  {
+    name: "REED.co.uk",
+    src: "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/3nh2x8gh_68931fbab4126ec7568889a5_65143907dc3ff0b3d10455a9_LOGO%20-%20REED%20BLUE%20_%20PINK.png",
+  },
+  {
+    name: "Cornetto",
+    src: "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/wg743jmb_lg-6556e08e6bcd7-cornetto.png",
+  },
+  {
+    name: "Taylor & Francis",
+    src: "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/7tyr51ay_taylor-and-francis-logo_freelogovectors.net_.png",
+  },
+];
+
+// Founder block
+export const FOUNDER = {
+  name: "Adrian Ryan",
+  role: "Founder & Creative Director, OPTICKS",
+  location: "Greater Manchester",
+  photo:
+    "https://customer-assets.emergentagent.com/job_design-subscription/artifacts/vlrndmxf_Profile%20picture%20Adrian%20Ryan.png",
+  bio: [
+    "From my roots in Manchester to working with national icons like the English National Ballet, my career has been defined by a multi-disciplined approach to visual storytelling. I don't just create assets — I build systems that move.",
+    "After a decade and a half of honing my craft in branding, motion and digital design, I launched The Crowd's Cut as part of OPTICKS to solve a simple problem: every wedding, birthday and anniversary has more cameras than a film set — but no editor.",
+  ],
+  linkedin: "https://www.linkedin.com/in/adrian-a-ryan/",
+};

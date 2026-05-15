@@ -21,7 +21,7 @@ export default function FAQ() {
           <div className="flex items-center justify-center gap-4 mb-6">
             <span className="h-px w-12 bg-[#d4af37]" />
             <span className="text-[11px] tracking-[0.3em] uppercase text-[#d4af37]">
-              Questions
+              ❓ FAQ
             </span>
             <span className="h-px w-12 bg-[#d4af37]" />
           </div>

@@ -1,0 +1,82 @@
+{
+  "summary": "Frontend-only verification for iteration 3 of The Crowd's Cut by OPTICKS. All 11 requested checks PASS on desktop (1920x4000) and mobile (375x800). New prices, live Calendly book buttons (3 pricing + nav + mobile-nav), Marquee/Partners/Founder sections, updated section overlines with emoji prefixes, 'Most popular' badge, and enlarged logos (nav 60px, footer 48px) all verified. Regression items (hero headline, 6-item FAQ accordion expand/collapse, footer mailto, BookCall iframe Calendly src, by-opticks markers, zero console errors) all still passing. Section ordering Hero -> Marquee -> HowItWorks -> Pricing -> Founder -> Partners -> Testimonials -> BookCall -> FAQ -> Footer is correct.",
+  "backend_issues": { "critical": [], "minor": [] },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [],
+    "console_warnings": [
+      {
+        "component": "Nav.jsx + ByOpticks.jsx",
+        "issue": "PRE-EXISTING (from iteration 2): nav-brand <a href='#top'> wraps ByOpticks which itself renders an <a> to https://opticks.xyz, producing nested-anchor React hydration warnings. Did NOT manifest as a console.error this run (no error-level logs captured) but the structural HTML problem still exists.",
+        "priority": "MEDIUM"
+      }
+    ]
+  },
+  "verified_checks": {
+    "pricing_amounts": { "basic": "\u00a3299", "highlight": "\u00a3599", "cinematic": "\u00a31,999" },
+    "featured_badge_text": "Most popular",
+    "pricing_book_buttons_all_external": {
+      "basic":     { "href": "https://calendly.com/hello-opticks/30min", "target": "_blank", "rel": "noopener noreferrer" },
+      "highlight": { "href": "https://calendly.com/hello-opticks/30min", "target": "_blank", "rel": "noopener noreferrer" },
+      "cinematic": { "href": "https://calendly.com/hello-opticks/30min", "target": "_blank", "rel": "noopener noreferrer" }
+    },
+    "nav_book_cta": { "href": "https://calendly.com/hello-opticks/30min", "target": "_blank" },
+    "nav_mobile_book_cta_at_375x800": { "href": "https://calendly.com/hello-opticks/30min", "target": "_blank" },
+    "marquee_section": { "exists": true, "marquee_tag_count": 18, "note": "9 tags duplicated for seamless scroll" },
+    "partners_section": {
+      "exists": true,
+      "partners_found": ["english-national-ballet", "universal-music", "reed-co-uk", "cornetto", "taylor-francis"]
+    },
+    "founder_section": {
+      "exists": true,
+      "founder_photo": true,
+      "founder_name_text": "Adrian Ryan.",
+      "founder_bio_0": true,
+      "founder_bio_1": true,
+      "founder_linkedin": { "href": "https://www.linkedin.com/in/adrian-a-ryan/", "target": "_blank" },
+      "founder_book_cta_href": "#book-call"
+    },
+    "overlines_with_emoji": {
+      "how-it-works": "\u2699 The process",
+      "pricing":      "\u2726 Pricing",
+      "testimonials": "\u2738 Stories",
+      "faq":          "\u2753 FAQ",
+      "book-call":    "\u260e Talk to us first"
+    },
+    "logo_sizes_px": { "nav": 60, "footer": 48 },
+    "regression": {
+      "hero_headline": "Every angle. One perfect story.",
+      "faq_items": 6,
+      "faq_toggle_first_item": { "open_state": "open", "close_state": "closed" },
+      "footer_email_cta_href": "mailto:hello@opticks.xyz",
+      "book_call_iframe_src": "https://calendly.com/hello-opticks/30min",
+      "by_opticks_markers": 3,
+      "console_errors": 0
+    },
+    "section_order_top_to_bottom": [
+      "hero-section", "marquee-section", "how-it-works-section", "pricing-section",
+      "founder-section", "partners-section", "testimonials-section", "book-call-section",
+      "faq-section", "footer-section"
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "(Carryover from iteration 2) Fix nested <a> inside <a> in Nav.jsx brand area to remove invalid HTML / React hydration warning. Not a regression — no functional impact this iteration."
+  ],
+  "critical_code_review_comments": [
+    "Pricing.jsx, Nav.jsx, Founder.jsx all correctly use target='_blank' rel='noopener noreferrer' on external Calendly/LinkedIn links — secure.",
+    "Marquee.jsx duplicates tag list 2x (9 -> 18 nodes) to enable seamless CSS keyframe scroll. Honors prefers-reduced-motion. Good.",
+    "Partners.jsx applies grayscale+invert filter to logos; logos may render as ghostly outlines on dark bg — visual acceptable but worth a manual eye check.",
+    "Founder photo uses grayscale->color on hover. Photo loaded fine.",
+    "BookCall.jsx iframe still hard-codes calendly URL via BRAND.calendly — consistent with pricing/nav buttons. Iframe has no sandbox attribute — acceptable for a trusted Calendly embed."
+  ],
+  "updated_files": [],
+  "success_rate": { "backend": "N/A", "frontend": "100% (11/11 requested checks)" },
+  "test_credentials": "none required",
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iteration 3 verified all new features (Marquee, Partners, Founder sections; live Calendly book buttons on all CTAs; new prices £299/£599/£1,999; 'Most popular' badge; emoji overlines; 60px nav logo / 48px footer logo). Section ordering between Hero/HowItWorks (marquee inserted) and between Pricing/Partners (founder inserted) is correct. Only known issue is the pre-existing nested-<a> in Nav.jsx brand area carried from iteration 2 — visual/functional behavior unaffected.",
+  "rca of the issue": "No new issues found. Existing minor structural HTML issue (nested anchors in Nav brand) carries over from iteration 2; root cause documented there."
+}

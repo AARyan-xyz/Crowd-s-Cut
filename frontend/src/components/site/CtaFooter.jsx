@@ -59,7 +59,7 @@ export default function CtaFooter() {
             <img
               src={BRAND.logo}
               alt="The Crowd's Cut by OPTICKS"
-              className="h-8 w-8 object-contain rounded-sm"
+              className="h-12 w-12 object-contain rounded-sm"
             />
             <span className="flex flex-col leading-tight">
               <span className="font-serif text-base tracking-wide text-[#fdfcf0]">

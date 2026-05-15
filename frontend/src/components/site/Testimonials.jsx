@@ -56,7 +56,7 @@ export default function Testimonials() {
           <div className="flex items-center gap-4 mb-6">
             <span className="h-px w-12 bg-[#d4af37]" />
             <span className="text-[11px] tracking-[0.3em] uppercase text-[#d4af37]">
-              Stories
+              ✸ Stories
             </span>
           </div>
           <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-[#fdfcf0] leading-[1.05] tracking-tight">
